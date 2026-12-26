@@ -49,7 +49,7 @@ end
 
 function EquipBait(bait)
   if bait then
-    repeat yield("/bait "..GetItemName(bait)) until WaitUntil(function () return GetCurrentBait() == bait end, 1)
+    repeat yield("/sbait "..GetItemName(bait)) until WaitUntil(function () return GetCurrentBait() == bait end, 1)
   end
 end
 
